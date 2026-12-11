@@ -1,6 +1,6 @@
 /* ======= SETTINGS: edit these, then publish ======= */
 const CFG = {
-  API_URL: '',                 // paste your Google Apps Script web app URL here. Empty = preview mode on this device only.
+  API_URL: 'https://script.google.com/macros/s/AKfycby0SJr2CBxo4NKVYIrqpqcLpIhEJkbvubb4KXpV23vWRbBJr7C5jgNw2O3lN_ItCxvLUw/exec',                 // paste your Google Apps Script web app URL here. Empty = preview mode on this device only.
   NAME: 'Chimalobim',
   FAMILY: 'the Ike family',
   DATE_LABEL: 'Mon 28 Dec',
